@@ -45,7 +45,7 @@ function Footer() {
                 <ul className="address">
                   <li className="location">
                     <i className="bx bxs-location-plus"></i>
-                    4200 Community Dr, 1107, West Palm Beach, FL 33409
+                    1317 Edge Water Dr Orlando, FL 32804
                   </li>
                   <li>
                     <i className="bx bxs-envelope"></i>
