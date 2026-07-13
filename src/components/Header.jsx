@@ -1,4 +1,5 @@
 import { TRUCK_TYPES } from '../data/siteContent';
+import Logo from './Logo';
 
 const NAV_LINKS = [
   { href: '#home', label: 'Home', active: true },
@@ -24,13 +25,13 @@ function Header() {
                   <i className="bx bx-phone-call"></i>
                   <a href="tel:+17867084024">786.708.4024</a>
                 </li>
-                <li>
+                <li className="d-none d-md-inline-block">
                   <i className="bx bx-phone-call"></i>
                   <a href="tel:+17868918640">+1 786 891 8640</a>
                 </li>
               </ul>
             </div>
-            <div className="col-lg-4 col-md-2">
+            <div className="col-lg-4 col-md-2 d-none d-md-block">
               <div className="header-right-content text-end">
                 <span>
                   <img src="/assets/img/flag/usa.png" alt="USA" style={{ width: 20, marginRight: 5 }} />
@@ -46,11 +47,7 @@ function Header() {
         <div className="mobile-nav">
           <div className="container">
             <div className="mobile-menu">
-              <div className="logo">
-                <a href="#home">
-                  <img src="/assets/img/logo.png" alt="Max Store LLC" />
-                </a>
-              </div>
+              <Logo className="logo" />
             </div>
           </div>
         </div>
@@ -58,9 +55,7 @@ function Header() {
         <div className="desktop-nav">
           <div className="container">
             <nav className="navbar navbar-expand-md navbar-light">
-              <a className="navbar-brand" href="#home">
-                <img src="/assets/img/logo.png" alt="Max Store LLC" />
-              </a>
+              <Logo className="navbar-brand" />
 
               <div className="collapse navbar-collapse mean-menu">
                 <ul className="navbar-nav m-auto">

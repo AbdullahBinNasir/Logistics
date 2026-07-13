@@ -6,14 +6,14 @@ function FaqCta() {
           <span className="top-title">Have Any Question?</span>
           <h2>We&apos;re Here to Help in Every Way Possible</h2>
           <p>Feel free to reach out to us anytime. Click the button to get in touch with us for any feedback or questions — we&apos;re here to provide full assistance in every way possible.</p>
-          <div className="shipment-btn">
-            <a href="#contact" className="default-btn">
-              <span>Contact Us</span>
-            </a>
-            <a href="tel:+17867084024" className="default-btn active">
-              <span>Call Us Now</span>
-            </a>
-          </div>
+        <div className="shipment-btn">
+          <a href="#contact" className="default-btn">
+            <span>Contact Us</span>
+          </a>
+          <a href="tel:+17867084024" className="default-btn active ms-md-3 ms-0">
+            <span>Call Us Now</span>
+          </a>
+        </div>
         </div>
       </div>
     </section>

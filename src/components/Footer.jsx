@@ -1,4 +1,5 @@
 import { FOOTER_SERVICES } from '../data/siteContent';
+import Logo from './Logo';
 
 function Footer() {
   const year = new Date().getFullYear();
@@ -10,9 +11,7 @@ function Footer() {
           <div className="row">
             <div className="col-lg-4 col-md-6">
               <div className="single-footer-widget">
-                <a href="#home" className="logo">
-                  <img src="/assets/img/logo.png" alt="Max Store LLC" />
-                </a>
+                <Logo className="logo" />
                 <p>At Max Store LLC, our mission is to provide seamless dispatching solutions that drive efficiency and growth for our clients in the trucking industry. Our dedicated team is committed to offering continuous support, ensuring optimal operations and client success.</p>
                 <ul className="social-icon">
                   <li>

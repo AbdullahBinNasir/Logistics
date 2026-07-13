@@ -16,14 +16,14 @@ function Hero() {
                   <p className="wow animate__animated animate__fadeInLeft" data-wow-delay="0.9s">
                     Experience continuous 24/7 support for your transportation business with our dedicated team of truck dispatch experts. Elevate your operation to new heights with Max Store LLC — your trusted partner.
                   </p>
-                  <div className="banner-btn wow animate__animated animate__fadeInUp" data-wow-delay="1s">
-                    <a href="#services" className="default-btn">
-                      <span>Our Services</span>
-                    </a>
-                    <a href="#contact" className="default-btn active">
-                      <span>Carrier Sign Up</span>
-                    </a>
-                  </div>
+								<div className="banner-btn wow animate__animated animate__fadeInUp" data-wow-delay="1s">
+									<a href="#services" className="default-btn">
+										<span>Our Services</span>
+									</a>
+									<a href="#contact" className="default-btn active ms-md-3 ms-0">
+										<span>Carrier Sign Up</span>
+									</a>
+								</div>
                 </div>
               </div>
             </div>
