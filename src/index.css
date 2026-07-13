@@ -1,0 +1,27 @@
+#contact .form-control::placeholder {
+  color: #ffffff;
+  opacity: 1;
+}
+
+#contact .form-control::-webkit-input-placeholder {
+  color: #ffffff;
+  opacity: 1;
+}
+
+#contact .form-control:-ms-input-placeholder {
+  color: #ffffff;
+  opacity: 1;
+}
+
+#contact .form-control::-ms-input-placeholder {
+  color: #ffffff;
+  opacity: 1;
+}
+
+#contact .form-control {
+  color: #ffffff;
+}
+
+#contact .form-control:focus {
+  color: #ffffff;
+}
