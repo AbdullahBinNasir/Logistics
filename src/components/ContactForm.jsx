@@ -75,7 +75,7 @@ function ContactForm() {
                     <div className="form-group terms-checkbox">
                       <input type="checkbox" id="termsAndConditions" name="termsAndConditions" required />
                       <label htmlFor="termsAndConditions">
-                        I Agree to the{' '}
+                      By providing your phone number, you agree to receive SMS messages from Maxx Store LLC regarding truck dispatching services, including load offers and dispatch updates. Message frequency varies. Message and data rates may apply. Reply to STOP to opt out or HELP for assistance. View our Privacy Policy at:&nbsp;  {' '}
                         <a
                           href="/assets/img/termsAndCondition.pdf"
                           target="_blank"
@@ -83,7 +83,7 @@ function ContactForm() {
                         >
                           terms and conditions
                         </a>
-                        :
+                        
                       </label>
                     </div>
                   </div>
